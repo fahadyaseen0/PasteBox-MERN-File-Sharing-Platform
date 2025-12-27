@@ -9,4 +9,4 @@ export default defineConfig({
       '/api/files': 'http://localhost:6600',
     },
   },
-})
+});
